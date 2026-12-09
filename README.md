@@ -1,0 +1,67 @@
+# 👋 Hi, I'm Vivek Patil
+
+### 💻 Aspiring Full Stack Developer | MCA Student
+
+Welcome to my GitHub profile!
+
+I'm passionate about building modern, responsive, and user-friendly web applications.
+
+- 🎓 MCA Student
+- 🌱 Learning Full Stack Development
+- 💻 Interested in Frontend and Backend Development
+- 🚀 Building real-world projects
+- 🎯 Goal: Become a Professional Full Stack Developer
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+
+**Backend**
+- Node.js
+- Java
+- Python
+
+**Database**
+- MySQL
+- SQL
+- MongoDB
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🚀 My Projects
+
+1. Vehicle Service Booking System
+2. Laundry Service Application UI/UX
+3. Personal Web Development Projects
+
+---
+
+## 📚 Currently Learning
+
+- Advanced React.js
+- Node.js & Express.js
+- REST APIs
+- Database Management
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/vivekpatil57
+
+---
+
+⭐ Thanks for visiting my profile!
+
+Let's build something amazing together!
