@@ -64,9 +64,6 @@ A personal website showcasing my skills and development journey.
 
 ---
 
-## 📫 Connect With Me
-
----
 
 ## 📫 Connect With Me
 
@@ -93,3 +90,10 @@ Let's build something amazing together!
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivekpatil57&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivekpatil57&layout=compact&theme=tokyonight)
+---
+
+## 👀 Profile Visitors
+
+![Profile Views](https://komarev.com/ghpvc/?username=vivekpatil57&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+
+Thanks for visiting my GitHub profile! 😊
