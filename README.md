@@ -93,5 +93,4 @@ Thanks for visiting my GitHub profile! 😊
 
 ## 📈 Contribution Activity
 
-[![Vivek's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vivekpatil57&theme=tokyo-night)](https://github.com/vivekpatil57)
-
+![Vivek's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vivekpatil57&theme=tokyo-night)
