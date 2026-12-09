@@ -19,6 +19,7 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 <p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,java,python,mysql,mongodb,git,github,vscode" />
 </p>
+
 **Frontend**
 - HTML5
 - CSS3
