@@ -44,9 +44,14 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 
 ## 🚀 My Projects
 
-1. Vehicle Service Booking System
-2. Laundry Service Application UI/UX
-3. Personal Web Development Projects
+ 1. Vehicle Service Booking System
+A web application for booking vehicle servicing online.
+
+2. Laundry Service Application
+A UI/UX design project for laundry service booking.
+
+3. Personal Portfolio Website
+A personal website showcasing my skills and development journey.
 
 ---
 
@@ -61,6 +66,19 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 
 ## 📫 Connect With Me
 
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+<a href="https://github.com/vivekpatil57">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+💻 GitHub: [@vivekpatil57](https://github.com/vivekpatil57)
+
+⭐ I'm always interested in learning, building and collaborating on new projects!
 - GitHub: https://github.com/vivekpatil57
 
 ---
