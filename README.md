@@ -68,3 +68,10 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 ⭐ Thanks for visiting my profile!
 
 Let's build something amazing together!
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivekpatil57&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivekpatil57&layout=compact&theme=tokyonight)
