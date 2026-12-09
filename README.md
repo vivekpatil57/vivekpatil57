@@ -14,7 +14,6 @@ I'm passionate about building modern, responsive, and user-friendly web applicat
 
 ---
 
-## 🛠️ Tech Stack
 ## 🛠️ My Skills
 
 <p align="left">
