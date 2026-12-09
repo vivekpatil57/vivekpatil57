@@ -73,8 +73,6 @@ A personal website showcasing my skills and development journey.
 </a>
 </p>
 
-💻 GitHub: [@vivekpatil57](https://github.com/vivekpatil57)
-
 ⭐ I'm always interested in learning, building and collaborating on new projects!
 - GitHub: https://github.com/vivekpatil57
 
@@ -85,15 +83,14 @@ A personal website showcasing my skills and development journey.
 Let's build something amazing together!
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivekpatil57&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivekpatil57&layout=compact&theme=tokyonight)
----
-
 ## 👀 Profile Visitors
 
 ![Profile Views](https://komarev.com/ghpvc/?username=vivekpatil57&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
 
 Thanks for visiting my GitHub profile! 😊
+---
+
+## 📈 Contribution Activity
+
+[![Vivek's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vivekpatil57&theme=tokyo-night)](https://github.com/vivekpatil57)
+
